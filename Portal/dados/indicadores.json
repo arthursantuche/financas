@@ -1,12 +1,12 @@
 {
  "fonte": "Banco Central do Brasil (SGS e Boletim Focus)",
- "geradoEm": "2026-12-04T10:50:53.546Z",
+ "geradoEm": "2026-12-04T17:59:38.387Z",
  "selicMeta": {
   "data": "2026-09-17",
   "valor": 13.75
  },
  "cdiAnual": {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "valor": 13.65
  },
  "ipca12m": {
@@ -26,15 +26,15 @@
   "valor": 0.6714
  },
  "dolar": {
-  "data": "2026-12-03",
-  "valor": 5.6065
+  "data": "2026-12-04",
+  "valor": 5.6934
  },
  "juroRealExPost": 0.08716429322374064,
- "cdiAcumulado12m": 0.14076773710338308,
- "cdiAcumuladoAno": 0.1288839454033961,
+ "cdiAcumulado12m": 0.1413471102217032,
+ "cdiAcumuladoAno": 0.12945728298158765,
  "ipcaAcumuladoAno": 0.04096848455567592,
  "poupancaAcumulada12m": 0.08972696695771454,
- "dolar12m": 0.05878909200785598,
+ "dolar12m": 0.07520018129626815,
  "expectativas": {
   "IPCA": {
    "data": "2026-11-27",
